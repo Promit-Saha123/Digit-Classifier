@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# MNIST data (large files, auto-downloaded)
+data/
+
+# Trained model weights (large binary files)
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# VS Code
+.vscode/
